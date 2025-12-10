@@ -1,0 +1,1945 @@
+Wikipedia Scraped Data
+Headers: 
+1. Location
+2. Population
+3. % ofworld
+4. Date
+5. Source (official or fromthe United Nations)
+6. Notes
+
+
+Row1:
+Location: World
+Population: 8,232,000,000
+% ofworld: 100%
+Date: 13 Jun 2025
+Source (official or fromthe United Nations): UN projection
+Notes: 
+
+Row2:
+Location: India
+Population: 1,417,492,000
+% ofworld: 17.3%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official projection
+Notes: [b]
+
+Row3:
+Location: China
+Population: 1,408,280,000
+% ofworld: 17.2%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: [c]
+
+Row4:
+Location: United States
+Population: 340,110,988
+% ofworld: 4.1%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: [d]
+
+Row5:
+Location: Indonesia
+Population: 284,438,782
+% ofworld: 3.5%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row6:
+Location: Pakistan
+Population: 241,499,431
+% ofworld: 2.9%
+Date: 1 Mar 2023
+Source (official or fromthe United Nations): 2023 census result
+Notes: [e]
+
+Row7:
+Location: Nigeria
+Population: 223,800,000
+% ofworld: 2.7%
+Date: 1 Jul 2023
+Source (official or fromthe United Nations): Official projection
+Notes: 
+
+Row8:
+Location: Brazil
+Population: 212,583,750
+% ofworld: 2.6%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): Official projection
+Notes: 
+
+Row9:
+Location: Bangladesh
+Population: 169,828,911
+% ofworld: 2.1%
+Date: 14 Jun 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: [f]
+
+Row10:
+Location: Russia
+Population: 146,028,325
+% ofworld: 1.8%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: [g]
+
+Row11:
+Location: Mexico
+Population: 130,575,786
+% ofworld: 1.6%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row12:
+Location: Japan
+Population: 123,300,000
+% ofworld: 1.5%
+Date: 1 Aug 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row13:
+Location: Philippines
+Population: 114,123,600
+% ofworld: 1.4%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official projection
+Notes: 
+
+Row14:
+Location: Democratic Republic of the Congo
+Population: 112,832,000
+% ofworld: 1.4%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): UN projection
+Notes: 
+
+Row15:
+Location: Ethiopia
+Population: 111,652,998
+% ofworld: 1.4%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row16:
+Location: Egypt
+Population: 107,271,260
+% ofworld: 1.3%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row17:
+Location: Vietnam
+Population: 101,343,800
+% ofworld: 1.2%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row18:
+Location: Iran
+Population: 85,961,000
+% ofworld: 1.0%
+Date: 20 Mar 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row19:
+Location: Turkey
+Population: 85,664,944
+% ofworld: 1.0%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row20:
+Location: Germany
+Population: 83,577,140
+% ofworld: 1.0%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row21:
+Location: France
+Population: 68,668,000
+% ofworld: 0.8%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: [h]
+
+Row22:
+Location: United Kingdom
+Population: 68,265,209
+% ofworld: 0.8%
+Date: 1 Jul 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: [i]
+
+Row23:
+Location: Tanzania
+Population: 68,153,004
+% ofworld: 0.8%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official projection
+Notes: [j]
+
+Row24:
+Location: Thailand
+Population: 65,859,640
+% ofworld: 0.8%
+Date: 31 Jul 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row25:
+Location: South Africa
+Population: 63,100,945
+% ofworld: 0.8%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row26:
+Location: Italy
+Population: 58,919,837
+% ofworld: 0.7%
+Date: 31 May 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row27:
+Location: Kenya
+Population: 53,330,978
+% ofworld: 0.7%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official projection
+Notes: 
+
+Row28:
+Location: Colombia
+Population: 52,695,952
+% ofworld: 0.6%
+Date: 1 Jan 2024
+Source (official or fromthe United Nations): Official projection
+Notes: 
+
+Row29:
+Location: Sudan
+Population: 51,662,000
+% ofworld: 0.6%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): UN projection
+Notes: 
+
+Row30:
+Location: Myanmar
+Population: 51,316,756
+% ofworld: 0.6%
+Date: 15 Oct 2024
+Source (official or fromthe United Nations): Provisional 2024 census result
+Notes: [k]
+
+Row31:
+Location: South Korea
+Population: 51,159,889
+% ofworld: 0.6%
+Date: 31 Jul 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row32:
+Location: Spain
+Population: 49,315,949
+% ofworld: 0.6%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row33:
+Location: Algeria
+Population: 47,400,000
+% ofworld: 0.6%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row34:
+Location: Argentina
+Population: 47,067,641
+% ofworld: 0.6%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row35:
+Location: Iraq
+Population: 46,118,793
+% ofworld: 0.6%
+Date: 24 Feb 2025
+Source (official or fromthe United Nations): 2024 census result
+Notes: 
+
+Row36:
+Location: Uganda
+Population: 45,905,417
+% ofworld: 0.6%
+Date: 10 May 2024
+Source (official or fromthe United Nations): 2024 census result
+Notes: 
+
+Row37:
+Location: Afghanistan
+Population: 43,844,000
+% ofworld: 0.5%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): UN projection (see note)
+Notes: [l]
+
+Row38:
+Location: Canada
+Population: 41,548,787
+% ofworld: 0.5%
+Date: 1 Apr 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row39:
+Location: Uzbekistan
+Population: 37,859,698
+% ofworld: 0.5%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row40:
+Location: Morocco
+Population: 37,712,153
+% ofworld: 0.5%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: [m]
+
+Row41:
+Location: Poland
+Population: 37,401,000
+% ofworld: 0.5%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row42:
+Location: Angola
+Population: 36,170,961
+% ofworld: 0.4%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row43:
+Location: Saudi Arabia
+Population: 35,300,280
+% ofworld: 0.4%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row44:
+Location: Peru
+Population: 34,350,244
+% ofworld: 0.4%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row45:
+Location: Malaysia
+Population: 34,231,700
+% ofworld: 0.4%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row46:
+Location: Mozambique
+Population: 34,090,466
+% ofworld: 0.4%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row47:
+Location: Ghana
+Population: 33,742,380
+% ofworld: 0.4%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row48:
+Location: Ukraine
+Population: 32,862,000
+% ofworld: 0.4%
+Date: 1 Apr 2025
+Source (official or fromthe United Nations): IMF estimate
+Notes: [n]
+
+Row49:
+Location: Yemen
+Population: 32,684,503
+% ofworld: 0.4%
+Date: 1 Jul 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row50:
+Location: Madagascar
+Population: 31,727,042
+% ofworld: 0.4%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row51:
+Location: Nepal
+Population: 29,911,840
+% ofworld: 0.4%
+Date: 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row52:
+Location: Cameroon
+Population: 29,442,327
+% ofworld: 0.4%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row53:
+Location: Ivory Coast
+Population: 29,389,150
+% ofworld: 0.4%
+Date: 14 Dec 2021
+Source (official or fromthe United Nations): 2021 census result
+Notes: 
+
+Row54:
+Location: Venezuela
+Population: 28,517,000
+% ofworld: 0.3%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): UN projection
+Notes: 
+
+Row55:
+Location: Australia
+Population: 27,400,013
+% ofworld: 0.3%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Official projection
+Notes: [o]
+
+Row56:
+Location: Niger
+Population: 26,312,034
+% ofworld: 0.3%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row57:
+Location: North Korea
+Population: 25,950,000
+% ofworld: 0.3%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row58:
+Location: Syria
+Population: 25,620,000
+% ofworld: 0.3%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): UN projection
+Notes: 
+
+Row59:
+Location: Burkina Faso
+Population: 24,070,553
+% ofworld: 0.3%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National projection
+Notes: 
+
+Row60:
+Location: Taiwan
+Population: 23,337,936
+% ofworld: 0.3%
+Date: 31 Jul 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: [p]
+
+Row61:
+Location: Mali
+Population: 22,395,489
+% ofworld: 0.3%
+Date: 15 Jun 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row62:
+Location: Sri Lanka
+Population: 21,763,170
+% ofworld: 0.3%
+Date: 19 Dec 2024
+Source (official or fromthe United Nations): Preliminary census result
+Notes: 
+
+Row63:
+Location: Malawi
+Population: 20,734,262
+% ofworld: 0.3%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row64:
+Location: Kazakhstan
+Population: 20,387,811
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row65:
+Location: Chile
+Population: 20,206,953
+% ofworld: 0.2%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row66:
+Location: Zambia
+Population: 19,693,423
+% ofworld: 0.2%
+Date: 8 Sep 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row67:
+Location: Somalia
+Population: 19,655,000
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): UN projection
+Notes: [q]
+
+Row68:
+Location: Chad
+Population: 19,340,757
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row69:
+Location: Romania
+Population: 19,036,031
+% ofworld: 0.2%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row70:
+Location: Senegal
+Population: 18,593,258
+% ofworld: 0.2%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row71:
+Location: Ecuador
+Population: 18,103,660
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row72:
+Location: Netherlands
+Population: 18,080,943
+% ofworld: 0.2%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: [r]
+
+Row73:
+Location: Guatemala
+Population: 18,079,810
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row74:
+Location: Cambodia
+Population: 17,577,760
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official projection
+Notes: 
+
+Row75:
+Location: Zimbabwe
+Population: 17,073,087
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official projection
+Notes: 
+
+Row76:
+Location: South Sudan
+Population: 15,786,898
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row77:
+Location: Guinea
+Population: 14,363,931
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row78:
+Location: Rwanda
+Population: 14,104,969
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row79:
+Location: Benin
+Population: 13,224,860
+% ofworld: 0.2%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row80:
+Location: Burundi
+Population: 12,332,788
+% ofworld: 0.2%
+Date: 16 Aug 2024
+Source (official or fromthe United Nations): Preliminary census result
+Notes: 
+
+Row81:
+Location: Tunisia
+Population: 11,972,169
+% ofworld: 0.1%
+Date: 6 Nov 2024
+Source (official or fromthe United Nations): 2024 census result
+Notes: 
+
+Row82:
+Location: Haiti
+Population: 11,867,032
+% ofworld: 0.1%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row83:
+Location: Belgium
+Population: 11,825,551
+% ofworld: 0.1%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row84:
+Location: Papua New Guinea
+Population: 11,781,559
+% ofworld: 0.1%
+Date: 1 Jul 2021
+Source (official or fromthe United Nations): National estimate
+Notes: 
+
+Row85:
+Location: Jordan
+Population: 11,734,000
+% ofworld: 0.1%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): National estimate
+Notes: 
+
+Row86:
+Location: Bolivia
+Population: 11,312,620
+% ofworld: 0.1%
+Date: 23 Mar 2024
+Source (official or fromthe United Nations): 2024 census result
+Notes: 
+
+Row87:
+Location: Czech Republic
+Population: 10,876,875
+% ofworld: 0.1%
+Date: 31 Mar 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row88:
+Location: Dominican Republic
+Population: 10,771,504
+% ofworld: 0.1%
+Date: 10 Nov 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row89:
+Location: Portugal
+Population: 10,749,635
+% ofworld: 0.1%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): 2024 estimate
+Notes: 
+
+Row90:
+Location: United Arab Emirates
+Population: 10,678,556
+% ofworld: 0.1%
+Date: 31 Dec 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row91:
+Location: Sweden
+Population: 10,592,686
+% ofworld: 0.1%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row92:
+Location: Tajikistan
+Population: 10,499,000
+% ofworld: 0.1%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row93:
+Location: Greece
+Population: 10,400,720
+% ofworld: 0.1%
+Date: 1 Jan 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row94:
+Location: Azerbaijan
+Population: 10,241,722
+% ofworld: 0.1%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row95:
+Location: Israel
+Population: 10,119,400
+% ofworld: 0.1%
+Date: 31 Jul 2025
+Source (official or fromthe United Nations): National monthly estimate
+Notes: [s]
+
+Row96:
+Location: Honduras
+Population: 9,892,632
+% ofworld: 0.1%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row97:
+Location: Cuba
+Population: 9,748,007
+% ofworld: 0.1%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row98:
+Location: Hungary
+Population: 9,539,502
+% ofworld: 0.1%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row99:
+Location: Austria
+Population: 9,200,931
+% ofworld: 0.1%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row100:
+Location: Belarus
+Population: 9,109,280
+% ofworld: 0.1%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row101:
+Location: Sierra Leone
+Population: 9,077,691
+% ofworld: 0.1%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row102:
+Location: Switzerland
+Population: 9,067,144
+% ofworld: 0.1%
+Date: 31 Mar 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row103:
+Location: Togo
+Population: 8,095,498
+% ofworld: 0.10%
+Date: 8 Nov 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row104:
+Location: Laos
+Population: 7,647,000
+% ofworld: 0.09%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row105:
+Location: Hong Kong (China)
+Population: 7,527,500
+% ofworld: 0.09%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): National estimate
+Notes: 
+
+Row106:
+Location: Libya
+Population: 7,459,000
+% ofworld: 0.09%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): UN projection
+Notes: 
+
+Row107:
+Location: Kyrgyzstan
+Population: 7,281,800
+% ofworld: 0.09%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row108:
+Location: Turkmenistan
+Population: 7,057,841
+% ofworld: 0.09%
+Date: 17 Dec 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row109:
+Location: Nicaragua
+Population: 6,803,886
+% ofworld: 0.08%
+Date: 30 Jun 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row110:
+Location: Serbia
+Population: 6,567,783
+% ofworld: 0.08%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: [t]
+
+Row111:
+Location: Central African Republic
+Population: 6,470,307
+% ofworld: 0.08%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row112:
+Location: Bulgaria
+Population: 6,437,360
+% ofworld: 0.08%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Official annual estimate
+Notes: 
+
+Row113:
+Location: Republic of the Congo
+Population: 6,142,180
+% ofworld: 0.07%
+Date: 17 May 2023
+Source (official or fromthe United Nations): 2023 census result
+Notes: 
+
+Row114:
+Location: Paraguay
+Population: 6,109,644
+% ofworld: 0.07%
+Date: 9 Nov 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row115:
+Location: Singapore
+Population: 6,036,900
+% ofworld: 0.07%
+Date: 30 Jun 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row116:
+Location: El Salvador
+Population: 6,029,976
+% ofworld: 0.07%
+Date: 2 May 2024
+Source (official or fromthe United Nations): 2024 census result
+Notes: 
+
+Row117:
+Location: Denmark
+Population: 6,002,420
+% ofworld: 0.07%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: [u]
+
+Row118:
+Location: Finland
+Population: 5,645,651
+% ofworld: 0.07%
+Date: 31 Jul 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: [v]
+
+Row119:
+Location: Norway
+Population: 5,606,944
+% ofworld: 0.07%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: [w]
+
+Row120:
+Location: Lebanon
+Population: 5,490,000
+% ofworld: 0.07%
+Date: 1 Jul 2021
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row121:
+Location: Palestine
+Population: 5,483,450
+% ofworld: 0.07%
+Date: 1 Jan 2023
+Source (official or fromthe United Nations): National annual projection
+Notes: [x]
+
+Row122:
+Location: Ireland
+Population: 5,458,600
+% ofworld: 0.07%
+Date: 1 Apr 2025
+Source (official or fromthe United Nations): National estimate
+Notes: 
+
+Row123:
+Location: Slovakia
+Population: 5,413,813
+% ofworld: 0.07%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row124:
+Location: New Zealand
+Population: 5,324,700
+% ofworld: 0.06%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: [y]
+
+Row125:
+Location: Costa Rica
+Population: 5,309,625
+% ofworld: 0.06%
+Date: 30 Jun 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row126:
+Location: Oman
+Population: 5,306,976
+% ofworld: 0.06%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row127:
+Location: Liberia
+Population: 5,248,621
+% ofworld: 0.06%
+Date: 10 Nov 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row128:
+Location: Mauritania
+Population: 4,927,532
+% ofworld: 0.06%
+Date: 25 Dec 2023
+Source (official or fromthe United Nations): 2023 census result
+Notes: 
+
+Row129:
+Location: Kuwait
+Population: 4,881,254
+% ofworld: 0.06%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row130:
+Location: Panama
+Population: 4,064,780
+% ofworld: 0.05%
+Date: 8 Jan 2023
+Source (official or fromthe United Nations): 2023 census result
+Notes: 
+
+Row131:
+Location: Croatia
+Population: 3,859,686
+% ofworld: 0.05%
+Date: 1 Jul 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row132:
+Location: Georgia
+Population: 3,704,500
+% ofworld: 0.05%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: [z]
+
+Row133:
+Location: Eritrea
+Population: 3,607,000
+% ofworld: 0.04%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): UN projection (see note)
+Notes: [aa]
+
+Row134:
+Location: Mongolia
+Population: 3,544,835
+% ofworld: 0.04%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row135:
+Location: Uruguay
+Population: 3,499,451
+% ofworld: 0.04%
+Date: 31 May 2023
+Source (official or fromthe United Nations): 2023 National census
+Notes: 
+
+Row136:
+Location: Bosnia and Herzegovina
+Population: 3,422,000
+% ofworld: 0.04%
+Date: 1 Jul 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row137:
+Location: Puerto Rico (US)
+Population: 3,203,295
+% ofworld: 0.04%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): Annual projection
+Notes: 
+
+Row138:
+Location: Qatar
+Population: 3,173,024
+% ofworld: 0.04%
+Date: 30 Nov 2024
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row139:
+Location: Armenia
+Population: 3,081,100
+% ofworld: 0.04%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row140:
+Location: Namibia
+Population: 3,022,401
+% ofworld: 0.04%
+Date: 24 Sep 2023
+Source (official or fromthe United Nations): 2023 National census
+Notes: 
+
+Row141:
+Location: Lithuania
+Population: 2,894,177
+% ofworld: 0.04%
+Date: 1 Aug 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row142:
+Location: Jamaica
+Population: 2,825,544
+% ofworld: 0.03%
+Date: 1 Jul 2019
+Source (official or fromthe United Nations): National projection
+Notes: 
+
+Row143:
+Location: Gabon
+Population: 2,469,296
+% ofworld: 0.03%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row144:
+Location: Gambia
+Population: 2,422,712
+% ofworld: 0.03%
+Date: 1 May 2024
+Source (official or fromthe United Nations): Preliminary census results
+Notes: 
+
+Row145:
+Location: Moldova
+Population: 2,381,300
+% ofworld: 0.03%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: [ab]
+
+Row146:
+Location: Albania
+Population: 2,363,314
+% ofworld: 0.03%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Annual national estimate
+Notes: 
+
+Row147:
+Location: Botswana
+Population: 2,359,609
+% ofworld: 0.03%
+Date: 18 Mar 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row148:
+Location: Lesotho
+Population: 2,306,000
+% ofworld: 0.03%
+Date: 1 Jul 2023
+Source (official or fromthe United Nations): Official projection
+Notes: 
+
+Row149:
+Location: Slovenia
+Population: 2,130,638
+% ofworld: 0.03%
+Date: 1 Apr 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row150:
+Location: Latvia
+Population: 1,830,400
+% ofworld: 0.02%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row151:
+Location: North Macedonia
+Population: 1,826,247
+% ofworld: 0.02%
+Date: 31 Dec 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row152:
+Location: Guinea-Bissau
+Population: 1,781,308
+% ofworld: 0.02%
+Date: 1 Jul 2023
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row153:
+Location: Equatorial Guinea
+Population: 1,668,768
+% ofworld: 0.02%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row154:
+Location: Bahrain
+Population: 1,594,654
+% ofworld: 0.02%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row155:
+Location: Kosovo
+Population: 1,585,566
+% ofworld: 0.02%
+Date: 4 Apr 2024
+Source (official or fromthe United Nations): 2024 national census
+Notes: 
+
+Row156:
+Location: Timor-Leste
+Population: 1,391,221
+% ofworld: 0.02%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row157:
+Location: Estonia
+Population: 1,369,995
+% ofworld: 0.02%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row158:
+Location: Trinidad and Tobago
+Population: 1,368,333
+% ofworld: 0.02%
+Date: 30 Jun 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row159:
+Location: Mauritius
+Population: 1,243,741
+% ofworld: 0.02%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National estimate
+Notes: 
+
+Row160:
+Location: Eswatini
+Population: 1,235,549
+% ofworld: 0.02%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): Official projection
+Notes: 
+
+Row161:
+Location: Djibouti
+Population: 1,066,809
+% ofworld: 0.01%
+Date: 20 May 2024
+Source (official or fromthe United Nations): 2024 census result
+Notes: 
+
+Row162:
+Location: Cyprus
+Population: 966,400
+% ofworld: 0.01%
+Date: 31 Dec 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: [ac]
+
+Row163:
+Location: Fiji
+Population: 900,869
+% ofworld: 0.01%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row164:
+Location: Comoros
+Population: 870,038
+% ofworld: 0.01%
+Date: 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row165:
+Location: Bhutan
+Population: 784,043
+% ofworld: 0.010%
+Date: 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row166:
+Location: Guyana
+Population: 772,975
+% ofworld: 0.009%
+Date: 1 Jul 2021
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row167:
+Location: Solomon Islands
+Population: 750,325
+% ofworld: 0.009%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row168:
+Location: Macau (China)
+Population: 685,900
+% ofworld: 0.008%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row169:
+Location: Luxembourg
+Population: 681,973
+% ofworld: 0.008%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row170:
+Location: Montenegro
+Population: 623,327
+% ofworld: 0.008%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row171:
+Location: Suriname
+Population: 616,500
+% ofworld: 0.008%
+Date: 1 Jul 2021
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row172:
+Location: Western Sahara (disputed)
+Population: 600,904
+% ofworld: 0.007%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): UN projection
+Notes: 
+
+Row173:
+Location: Malta
+Population: 574,250
+% ofworld: 0.007%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row174:
+Location: Maldives
+Population: 515,132
+% ofworld: 0.006%
+Date: 13 Sep 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row175:
+Location: Cape Verde
+Population: 491,233
+% ofworld: 0.006%
+Date: 16 Jun 2021
+Source (official or fromthe United Nations): 2021 census result
+Notes: 
+
+Row176:
+Location: Northern Cyprus
+Population: 476,214
+% ofworld: 0.006%
+Date: 31 Dec 2023
+Source (official or fromthe United Nations): Official projection
+Notes: [ad]
+
+Row177:
+Location: Brunei
+Population: 455,500
+% ofworld: 0.006%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row178:
+Location: Belize
+Population: 417,634
+% ofworld: 0.005%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row179:
+Location: Bahamas
+Population: 398,165
+% ofworld: 0.005%
+Date: 4 Apr 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row180:
+Location: Iceland
+Population: 391,810
+% ofworld: 0.005%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row181:
+Location: Transnistria
+Population: 360,938
+% ofworld: 0.004%
+Date: 31 Dec 2022
+Source (official or fromthe United Nations): Official estimate
+Notes: [ae]
+
+Row182:
+Location: Vanuatu
+Population: 321,409
+% ofworld: 0.004%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row183:
+Location: French Polynesia (France)
+Population: 279,500
+% ofworld: 0.003%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row184:
+Location: New Caledonia (France)
+Population: 264,596
+% ofworld: 0.003%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row185:
+Location: Barbados
+Population: 267,800
+% ofworld: 0.003%
+Date: 31 Dec 2022
+Source (official or fromthe United Nations): 
+Notes: 
+
+Row186:
+Location: Abkhazia
+Population: 244,236
+% ofworld: 0.003%
+Date: 1 Jan 2022
+Source (official or fromthe United Nations): Official estimate
+Notes: [af]
+
+Row187:
+Location: São Tomé and Príncipe
+Population: 209,607
+% ofworld: 0.003%
+Date: 2024
+Source (official or fromthe United Nations): Preliminary census result
+Notes: 
+
+Row188:
+Location: Samoa
+Population: 205,557
+% ofworld: 0.003%
+Date: 6 Nov 2021
+Source (official or fromthe United Nations): Census 2021
+Notes: 
+
+Row189:
+Location: Saint Lucia
+Population: 184,100
+% ofworld: 0.002%
+Date: 1 Jul 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row190:
+Location: Curaçao (Netherlands)
+Population: 155,826
+% ofworld: 0.002%
+Date: 2 Sep 2023
+Source (official or fromthe United Nations): 2023 census result
+Notes: 
+
+Row191:
+Location: Guam (US)
+Population: 153,836
+% ofworld: 0.002%
+Date: 1 Apr 2020
+Source (official or fromthe United Nations): 2020 census result
+Notes: 
+
+Row192:
+Location: Seychelles
+Population: 122,729
+% ofworld: 0.001%
+Date: 30 Jun 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row193:
+Location: Kiribati
+Population: 120,740
+% ofworld: 0.001%
+Date: 1 Jul 2021
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row194:
+Location: Saint Vincent and the Grenadines
+Population: 110,872
+% ofworld: 0.001%
+Date: 1 Jul 2022
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row195:
+Location: Grenada
+Population: 109,021
+% ofworld: 0.001%
+Date: 2021
+Source (official or fromthe United Nations): Preliminary Census results
+Notes: 
+
+Row196:
+Location: Aruba (Netherlands)
+Population: 107,566
+% ofworld: 0.001%
+Date: 31 Dec 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row197:
+Location: Micronesia
+Population: 105,564
+% ofworld: 0.001%
+Date: 2025
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row198:
+Location: Antigua and Barbuda
+Population: 103,603
+% ofworld: 0.001%
+Date: 1 Jan 2024
+Source (official or fromthe United Nations): National annual estimate
+Notes: 
+
+Row199:
+Location: Jersey (UK)
+Population: 103,267
+% ofworld: 0.001%
+Date: 21 Mar 2021
+Source (official or fromthe United Nations): 2021 census result
+Notes: 
+
+Row200:
+Location: Tonga
+Population: 100,179
+% ofworld: 0.001%
+Date: 1 Jan 2022
+Source (official or fromthe United Nations): National annual estimate
+Notes: 
+
+Row201:
+Location: Andorra
+Population: 88,306
+% ofworld: 0.001%
+Date: 31 Jul 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row202:
+Location: U.S. Virgin Islands (US)
+Population: 87,146
+% ofworld: 0.001%
+Date: 1 Apr 2020
+Source (official or fromthe United Nations): 2020 census result
+Notes: 
+
+Row203:
+Location: Cayman Islands (UK)
+Population: 84,738
+% ofworld: 0.001%
+Date: 31 Dec 2023
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row204:
+Location: Isle of Man (UK)
+Population: 84,530
+% ofworld: 0.001%
+Date: 1 Apr 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row205:
+Location: Dominica
+Population: 67,408
+% ofworld: 0.0008%
+Date: 31 Dec 2017
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row206:
+Location: Guernsey (UK)
+Population: 64,781
+% ofworld: 0.0008%
+Date: 31 Dec 2023
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row207:
+Location: Bermuda (UK)
+Population: 64,055
+% ofworld: 0.0008%
+Date: 1 Jul 2021
+Source (official or fromthe United Nations): National annual projection
+Notes: 
+
+Row208:
+Location: Greenland (Denmark)
+Population: 56,542
+% ofworld: 0.0007%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): National quarterly estimate
+Notes: 
+
+Row209:
+Location: South Ossetia
+Population: 56,520
+% ofworld: 0.0007%
+Date: 31 Dec 2021
+Source (official or fromthe United Nations): Official estimate
+Notes: [ag]
+
+Row210:
+Location: Faroe Islands (Denmark)
+Population: 55,042
+% ofworld: 0.0007%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row211:
+Location: Saint Kitts and Nevis
+Population: 51,320
+% ofworld: 0.0006%
+Date: 2022
+Source (official or fromthe United Nations): 2022 census result
+Notes: 
+
+Row212:
+Location: Turks and Caicos Islands (UK)
+Population: 50,894
+% ofworld: 0.0006%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row213:
+Location: American Samoa (US)
+Population: 49,710
+% ofworld: 0.0006%
+Date: 1 Apr 2020
+Source (official or fromthe United Nations): 2020 census result
+Notes: 
+
+Row214:
+Location: Northern Mariana Islands (US)
+Population: 47,329
+% ofworld: 0.0006%
+Date: 1 Apr 2020
+Source (official or fromthe United Nations): 2020 census result
+Notes: 
+
+Row215:
+Location: Marshall Islands
+Population: 42,418
+% ofworld: 0.0005%
+Date: 30 Sep 2021
+Source (official or fromthe United Nations): 2021 Census
+Notes: 
+
+Row216:
+Location: Sint Maarten (Netherlands)
+Population: 41,349
+% ofworld: 0.0005%
+Date: 1 Jan 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row217:
+Location: Liechtenstein
+Population: 40,900
+% ofworld: 0.0005%
+Date: 30 Dec 2024
+Source (official or fromthe United Nations): National estimate
+Notes: 
+
+Row218:
+Location: British Virgin Islands (UK)
+Population: 39,471
+% ofworld: 0.0005%
+Date: 1 Jul 2024
+Source (official or fromthe United Nations): UN estimate
+Notes: 
+
+Row219:
+Location: Monaco
+Population: 38,423
+% ofworld: 0.0005%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Census
+Notes: 
+
+Row220:
+Location: Gibraltar (UK)
+Population: 38,000
+% ofworld: 0.0005%
+Date: 14 Nov 2022
+Source (official or fromthe United Nations): Preliminary census results
+Notes: 
+
+Row221:
+Location: San Marino
+Population: 34,132
+% ofworld: 0.0004%
+Date: 31 Jul 2025
+Source (official or fromthe United Nations): Monthly national estimate
+Notes: 
+
+Row222:
+Location: Saint Martin (France)
+Population: 31,496
+% ofworld: 0.0004%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row223:
+Location: Bonaire (Netherlands)
+Population: 26,552
+% ofworld: 0.0003%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row224:
+Location: Palau
+Population: 16,733
+% ofworld: 0.0002%
+Date: 1 Jul 2021
+Source (official or fromthe United Nations): 2021 Census
+Notes: 
+
+Row225:
+Location: Anguilla (UK)
+Population: 16,010
+% ofworld: 0.0002%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row226:
+Location: Cook Islands (New Zealand)
+Population: 15,040
+% ofworld: 0.0002%
+Date: 1 Jul 2021
+Source (official or fromthe United Nations): 2021 Census
+Notes: 
+
+Row227:
+Location: Nauru
+Population: 11,680
+% ofworld: 0.0001%
+Date: 30 Oct 2021
+Source (official or fromthe United Nations): 2021 Census
+Notes: 
+
+Row228:
+Location: Wallis and Futuna (France)
+Population: 11,620
+% ofworld: 0.0001%
+Date: 24 Jul 2023
+Source (official or fromthe United Nations): 2023 Census
+Notes: 
+
+Row229:
+Location: Tuvalu
+Population: 10,643
+% ofworld: 0.0001%
+Date: 12 Dec 2022
+Source (official or fromthe United Nations): 2022 Census
+Notes: 
+
+Row230:
+Location: Saint Barthélemy (France)
+Population: 10,562
+% ofworld: 0.0001%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row231:
+Location: Saint Pierre and Miquelon (France)
+Population: 5,819
+% ofworld: 0%
+Date: 1 Jan 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row232:
+Location: Saint Helena, Ascension and Tristan da Cunha (UK)
+Population: 5,651
+% ofworld: 0%
+Date: 1 Jul 2021
+Source (official or fromthe United Nations): 2021 Census
+Notes: 
+
+Row233:
+Location: Montserrat (UK)
+Population: 4,386
+% ofworld: 0%
+Date: 23 Sep 2023
+Source (official or fromthe United Nations): 2023 census result
+Notes: 
+
+Row234:
+Location: Falkland Islands (UK)
+Population: 3,662
+% ofworld: 0%
+Date: 10 Oct 2021
+Source (official or fromthe United Nations): 2021 census result
+Notes: 
+
+Row235:
+Location: Norfolk Island (Australia)
+Population: 2,188
+% ofworld: 0%
+Date: 1 Jan 2021
+Source (official or fromthe United Nations): 2021 Census
+Notes: 
+
+Row236:
+Location: Saba (Netherlands)
+Population: 2,158
+% ofworld: 0%
+Date: 1 Jul 2025
+Source (official or fromthe United Nations): Official estimate
+Notes: 
+
+Row237:
+Location: Christmas Island (Australia)
+Population: 1,692
+% ofworld: 0%
+Date: 1 Jan 2021
+Source (official or fromthe United Nations): 2021 Census
+Notes: 
+
+Row238:
+Location: Niue (New Zealand)
+Population: 1,681
+% ofworld: 0%
+Date: 11 Nov 2022
+Source (official or fromthe United Nations): 2022 Census
+Notes: 
+
+Row239:
+Location: Tokelau (New Zealand)
+Population: 1,647
+% ofworld: 0%
+Date: 1 Jan 2019
+Source (official or fromthe United Nations): 2019 Census
+Notes: 
+
+Row240:
+Location: Vatican City
+Population: 882
+% ofworld: 0%
+Date: 31 Dec 2024
+Source (official or fromthe United Nations): Official figure
+Notes: [ah]
+
+Row241:
+Location: Cocos (Keeling) Islands (Australia)
+Population: 593
+% ofworld: 0%
+Date: 30 Jun 2020
+Source (official or fromthe United Nations): 2021 Census
+Notes: 
+
+Row242:
+Location: Pitcairn Islands (UK)
+Population: 35
+% ofworld: 0%
+Date: 1 Jul 2023
+Source (official or fromthe United Nations): Official estimate
+Notes: 

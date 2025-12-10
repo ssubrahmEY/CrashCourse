@@ -1,0 +1,51 @@
+2025-09-02 18:30:42,902 - INFO - Starting the scraping process
+2025-09-02 18:30:42,902 - INFO - Scraping data from: https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
+2025-09-02 18:30:42,919 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 18:30:43,658 - ERROR - Request error for https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_countries_and_dependencies_by_population (Caused by ProxyError('Unable to connect to proxy', NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1066add30>: Failed to resolve 'proxy.example.com' ([Errno 8] nodename nor servname provided, or not known)")))
+2025-09-02 18:35:31,842 - INFO - Starting the scraping process
+2025-09-02 18:35:31,842 - INFO - Scraping data from: https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
+2025-09-02 18:35:31,855 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 18:35:32,645 - ERROR - Request error for https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_countries_and_dependencies_by_population (Caused by ProxyError('Unable to connect to proxy', NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x111591d30>: Failed to resolve 'proxy.example.com' ([Errno 8] nodename nor servname provided, or not known)")))
+2025-09-02 18:37:29,722 - INFO - Starting the scraping process
+2025-09-02 18:37:29,722 - INFO - Scraping data from: https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
+2025-09-02 18:37:29,729 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 18:37:29,733 - ERROR - Request error for https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_countries_and_dependencies_by_population (Caused by ProxyError('Unable to connect to proxy', NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x106b45d30>: Failed to resolve 'proxy.example.com' ([Errno 8] nodename nor servname provided, or not known)")))
+2025-09-02 18:37:41,852 - INFO - Starting the scraping process
+2025-09-02 18:37:41,852 - INFO - Scraping data from: https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
+2025-09-02 18:37:41,869 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 18:37:42,074 - DEBUG - https://en.wikipedia.org:443 "GET /wiki/List_of_countries_and_dependencies_by_population HTTP/1.1" 200 108097
+2025-09-02 18:37:42,335 - INFO - Finished the scraping process
+2025-09-02 18:42:29,580 - INFO - Starting the scraping process
+2025-09-02 18:42:29,580 - INFO - Scraping data from: https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
+2025-09-02 18:42:29,598 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 18:42:29,815 - DEBUG - https://en.wikipedia.org:443 "GET /wiki/List_of_countries_and_dependencies_by_population HTTP/1.1" 200 108097
+2025-09-02 18:42:30,137 - INFO - Saved table data to countries_by_population.csv
+2025-09-02 18:42:30,138 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 18:42:30,379 - DEBUG - https://en.wikipedia.org:443 "GET /wiki/India HTTP/1.1" 200 234902
+2025-09-02 18:42:30,754 - INFO - Finished the scraping process
+2025-09-02 18:43:49,874 - INFO - Starting the scraping process
+2025-09-02 18:43:49,874 - INFO - Scraping data from: https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
+2025-09-02 18:43:49,879 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 18:43:50,097 - DEBUG - https://en.wikipedia.org:443 "GET /wiki/List_of_countries_and_dependencies_by_population HTTP/1.1" 200 108097
+2025-09-02 18:43:50,352 - INFO - Saved table data to countries_by_population.csv
+2025-09-02 18:43:50,353 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 18:43:50,557 - DEBUG - https://en.wikipedia.org:443 "GET /wiki/India HTTP/1.1" 200 234902
+2025-09-02 18:43:50,929 - INFO - Finished the scraping process
+2025-09-02 19:00:02,135 - INFO - Starting the scraping process
+2025-09-02 19:00:02,135 - INFO - Scraping data from: https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
+2025-09-02 19:00:02,151 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 19:00:02,768 - DEBUG - https://en.wikipedia.org:443 "GET /wiki/List_of_countries_and_dependencies_by_population HTTP/1.1" 200 None
+2025-09-02 19:00:03,628 - INFO - Saved table data to countries_by_population.csv
+2025-09-02 19:00:03,629 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 19:00:04,749 - DEBUG - https://en.wikipedia.org:443 "GET /wiki/India HTTP/1.1" 200 None
+2025-09-02 19:00:12,275 - INFO - Finished the scraping process
+2025-09-02 19:00:12,275 - INFO - Writing scraped data to file
+2025-09-02 19:09:02,799 - INFO - Starting the scraping process
+2025-09-02 19:09:02,799 - INFO - Scraping data from: https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
+2025-09-02 19:09:02,817 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 19:09:03,105 - DEBUG - https://en.wikipedia.org:443 "GET /wiki/List_of_countries_and_dependencies_by_population HTTP/1.1" 200 108098
+2025-09-02 19:09:03,417 - INFO - Saved table data to countries_by_population.csv
+2025-09-02 19:09:03,418 - DEBUG - Starting new HTTPS connection (1): en.wikipedia.org:443
+2025-09-02 19:09:03,687 - DEBUG - https://en.wikipedia.org:443 "GET /wiki/India HTTP/1.1" 200 234873
+2025-09-02 19:09:04,098 - INFO - Finished the scraping process
+2025-09-02 19:09:04,098 - INFO - Writing scraped data to file
